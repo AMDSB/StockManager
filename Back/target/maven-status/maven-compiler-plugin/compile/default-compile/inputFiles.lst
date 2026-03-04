@@ -1,9 +1,17 @@
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\controller\ProduitController.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\service\ProduitService.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\repository\ProduitRepository.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\mappers\impl\ProduitMapperImpl.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\entity\Produit.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\dto\ProduitDto.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\BackendApplication.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\init\ProduitInit.java
-C:\Users\Mbayang\Documents\Fram Dev Web\TP\Lumiere Back\Lumiere\src\main\java\sn\edu\ugb\demo\mappers\ProduitMapper.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\controller\FournisseurController.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\mappers\impl\ProduitMapperImpl.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\entity\Produit.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\repository\ProduitRepository.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\mappers\FournisseurMapper.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\mappers\ProduitMapper.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\service\FournisseurService.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\service\ProduitService.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\entity\Fournisseur.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\mappers\impl\FournisseurMapperImpl.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\dto\FournisseurDto.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\controller\ProduitController.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\repository\FournisseurRepository.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\BackendApplication.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\init\FournisseurInit.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\dto\ProduitDto.java
+C:\Users\Mbayang\Documents\Fram Dev Web\TP\StockManager\Back\src\main\java\sn\edu\ugb\demo\init\ProduitInit.java
