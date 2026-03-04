@@ -1,0 +1,116 @@
+<!-- <li class="produit-item">
+  <div class="produit-item-column id">{{ produit?.id }}</div>
+  <div class="produit-item-column name">{{ produit?.nom }}</div>
+  <div class="produit-item-column price">{{ produit?.prix }} F</div>
+  <div class="produit-item-column stock">
+    <span class="badge">{{ produit?.quantite }} en stock</span>
+  </div>
+  <div class="produit-item-column actions">
+     <button class="btn-edit" [routerLink]="['/produits/modifier',produit?.id]">Modifier</button>
+  </div>
+</li> -->
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
+<li class="produit-item">
+  <div class="produit-item-column id">{{ produit?.id }}</div>
+  <div class="produit-item-column name">{{ produit?.nom }}</div>
+  <div class="produit-item-column price">{{ produit?.prix }} F</div>
+  <div class="produit-item-column stock">
+    <span class="badge">{{ produit?.quantite }} en stock</span>
+  </div>
+
+  <div class="produit-item-column actions">
+    <div class="menu-container">
+      <button class="menu-btn" (click)="toggleMenu()">
+        ⋮
+      </button>
+
+      <div class="menu-dropdown" *ngIf="menuOpen">
+        <button 
+          class="dropdown-item"
+          [routerLink]="['/produits/modifier', produit?.id]"
+        >
+          Modifier
+        </button>
+
+        <button 
+          class="dropdown-item delete"
+          (click)="onDelete()"
+        >
+          Supprimer
+        </button>
+      </div>
+    </div>
+  </div>
+</li> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="produit-item">
+  <div class="produit-item-column id">{{ produit.id }}</div>
+  <div class="produit-item-column name">{{ produit.nom }}</div>
+  <div class="produit-item-column price">{{ produit.prix }} F</div>
+  <div class="produit-item-column stock">
+<span class="badge" [ngClass]="{ 'low-stock': produit.quantite <= 3 }">
+  {{ produit.quantite }} en stock
+</span>  </div>
+
+  <div class="produit-item-column actions">
+    <button class="menu-btn" (click)="openPopup()">
+      ⋮
+    </button>
+  </div>
+</li>
+
+<!-- POPUP MODAL -->
+<div class="popup-overlay" *ngIf="popupOpen">
+  <div class="popup">
+    <h3>Que voulez-vous faire avec le produit <strong>{{ produit.nom }}</strong> ?</h3>
+
+    <div class="popup-actions">
+      <button 
+        class="btn-primary"
+        [routerLink]="['/produits/modifier', produit.id]"
+        (click)="closePopup()"
+      >
+        Modifier
+      </button>
+
+      <button 
+        class="btn-danger"
+        (click)="confirmDelete()"
+      >
+        Supprimer
+      </button>
+
+      <button 
+        class="btn-cancel"
+        (click)="closePopup()"
+      >
+        Annuler
+      </button>
+    </div>
+  </div>
+</div>

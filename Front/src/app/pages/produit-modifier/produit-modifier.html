@@ -1,0 +1,42 @@
+<div class="container">
+  <h1>Modifier le produit</h1>
+
+  <div class="card" *ngIf="produitForm">
+
+    <form [formGroup]="produitForm" (ngSubmit)="onSubmit()">
+
+      <!-- Nom -->
+      <div class="form-group">
+        <label>Nom du produit</label>
+        <input type="text" formControlName="nom" />
+        <small *ngIf="f['nom'].touched && f['nom'].invalid">
+          Le nom est obligatoire
+        </small>
+      </div>
+
+      <!-- Prix -->
+      <div class="form-group">
+        <label>Prix (FCFA)</label>
+        <input type="number" formControlName="prix" />
+        <small *ngIf="f['prix'].touched && f['prix'].invalid">
+          Le prix doit être supérieur à 0
+        </small>
+      </div>
+
+      <!-- Quantité -->
+      <div class="form-group">
+        <label>Quantité</label>
+        <input type="number" formControlName="quantite" />
+        <small *ngIf="f['quantite'].touched && f['quantite'].invalid">
+          Quantité invalide
+        </small>
+      </div>
+
+      <button type="submit" [disabled]="loading">
+        {{ loading ? 'Modification en cours...' : 'Modifier' }}
+      </button>
+
+    </form>
+
+  </div>
+</div>

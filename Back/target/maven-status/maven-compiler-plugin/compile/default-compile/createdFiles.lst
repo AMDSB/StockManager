@@ -1,0 +1,10 @@
+sn\edu\ugb\demo\entity\Produit$ProduitBuilder.class
+sn\edu\ugb\demo\entity\Produit.class
+sn\edu\ugb\demo\dto\ProduitDto.class
+sn\edu\ugb\demo\init\ProduitInit.class
+sn\edu\ugb\demo\repository\ProduitRepository.class
+sn\edu\ugb\demo\controller\ProduitController.class
+sn\edu\ugb\demo\mappers\ProduitMapper.class
+sn\edu\ugb\demo\BackendApplication.class
+sn\edu\ugb\demo\mappers\impl\ProduitMapperImpl.class
+sn\edu\ugb\demo\service\ProduitService.class

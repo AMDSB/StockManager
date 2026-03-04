@@ -1,0 +1,32 @@
+<header class="header">
+  <div class="header-container">
+
+    <!-- Logo -->
+    <div class="logo">
+      <img src="assets/logoo.png" alt="Logo">
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+      <a routerLink="/produits" routerLinkActive="active">Produits</a>
+      <a routerLink="/commandes" routerLinkActive="active">Commandes</a>
+      <a routerLink="/utilisateurs" routerLinkActive="active">Utilisateurs</a>
+    </nav>
+
+    <!-- Profil -->
+    <div class="profile">
+      <button class="profile-btn" (click)="toggleMenu()">
+        👤
+      </button>
+
+      <div class="dropdown" *ngIf="menuOpen">
+        <a href="#">Mon compte</a>
+        <a href="#">Paramètres</a>
+        <hr>
+        <a href="#" class="logout">Déconnexion</a>
+      </div>
+    </div>
+
+  </div>
+</header>

@@ -1,0 +1,150 @@
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 85px;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1300px;
+  height: 100%;
+  margin: auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== Logo ===== */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #4f46e5;
+}
+
+.logo img {
+  width: 140px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* ===== Navigation ===== */
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 1.2rem;
+  font-weight: 500;
+  position: relative;
+  transition: 0.2s ease;
+}
+
+.nav a:hover {
+  color: #4f46e5;
+}
+
+.nav a.active {
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.nav a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: #4f46e5;
+  border-radius: 2px;
+}
+
+/* ===== Profil ===== */
+
+.profile {
+  position: relative;
+}
+
+.profile-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #eef2ff;
+  cursor: pointer;
+  font-size: 1.1rem;
+  transition: 0.2s ease;
+}
+
+.profile-btn:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+/* ===== Dropdown ===== */
+
+.dropdown {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  min-width: 170px;
+  padding: 0.5rem 0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.18s ease;
+}
+
+.dropdown a {
+  display: block;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+  font-size: 0.85rem;
+  color: #374151;
+  transition: 0.15s ease;
+}
+
+.dropdown a:hover {
+  background: #f3f4f6;
+}
+
+.dropdown .logout {
+  color: #dc2626;
+}
+
+.dropdown .logout:hover {
+  background: #fee2e2;
+}
+
+.dropdown hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 0.4rem 0;
+}
+
+/* ===== Animation ===== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,43 @@
+
+<div class="container">
+  <h1>Ajouter un produit</h1>
+
+  <div class="card">
+    <form [formGroup]="produitForm" (ngSubmit)="onSubmit()">
+
+      <!-- Nom -->
+      <div class="form-group">
+        <label>Nom du produit</label>
+        <input type="text" formControlName="nom" />
+        <small *ngIf="f['nom'].touched && f['nom'].invalid">
+          Le nom est obligatoire
+        </small>
+      </div>
+
+      <!-- Prix -->
+      <div class="form-group">
+        <label>Prix (FCFA)</label>
+        <input type="number" formControlName="prix" />
+        <small *ngIf="f['prix'].touched && f['prix'].invalid">
+          Le prix doit être supérieur à 0
+        </small>
+      </div>
+
+      <!-- Quantité -->
+      <div class="form-group">
+        <label>Quantité</label>
+        <input type="number" formControlName="quantite" />
+        <small *ngIf="f['quantite'].touched && f['quantite'].invalid">
+          La quantité doit être valide
+        </small>
+      </div>
+
+      <button type="submit" [disabled]="loading">
+        {{ loading ? 'Ajout en cours...' : 'Ajouter' }}
+      </button>
+
+      <p class="message">{{ message }}</p>
+
+    </form>
+  </div>
+</div>
